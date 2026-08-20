@@ -54,13 +54,13 @@ public class Librarybook {
 		bi.changelibrarian();
 		
 		
-//		bj.bookid=1222;
-//		bj.booktitle="Deep Work";
-//		bj.authorname="Cal Newport";
-//		bj.availablecopies=8;
-//		bj.displaybookdetails();
-//		bj.issuebook();
-//	
+		bj.bookid=1222;
+		bj.booktitle="Deep Work";
+		bj.authorname="Cal Newport";
+		bj.availablecopies=8;
+		bj.displaybookdetails();
+		bj.issuebook();
+	    bj.changelibrarian();
 		
 		
 
