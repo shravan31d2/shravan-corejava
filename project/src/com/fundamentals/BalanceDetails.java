@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class BalanceDetails {
 	// double balance = 15000;
-	static double balance=100;
+	static double balance=10000;
 
 	void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
