@@ -134,7 +134,7 @@ public class MovieTicketBooking {
 		raone=sc.next();
 
 }while(raone.equalsIgnoreCase("yes"));
-		System.out.println("your total bill to pay:"+totalprice);
+		System.out.println("Your Total Bill To Pay:"+totalprice);
 		
 	}
 	
